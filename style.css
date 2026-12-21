@@ -1,10 +1,10 @@
 :root {
-  --bg: #101315;
-  --panel: #171c1e;
-  --ink: #f0f2eb;
-  --muted: #acb5b5;
-  --accent: #c6ef85;
-  --line: #303739;
+  --bg: #0d1728;
+  --panel: #15233a;
+  --ink: #eef4ff;
+  --muted: #aabbd2;
+  --accent: #8bbcff;
+  --line: #30435e;
 }
 * {
   box-sizing: border-box;
@@ -113,17 +113,10 @@ h1 {
   font-weight: 650;
   margin: 0 0 28px;
 }
-h1 span {
-  color: var(--muted);
-}
 .intro {
   max-width: 410px;
   font-size: 16px;
   color: var(--muted);
-}
-.intro strong {
-  color: var(--ink);
-  font-weight: 500;
 }
 .hero-actions {
   display: flex;
@@ -143,7 +136,7 @@ h1 span {
   font-weight: 650;
 }
 .button:hover {
-  background: #dcffab;
+  background: #b6d6ff;
   color: var(--bg);
 }
 .text-link {
