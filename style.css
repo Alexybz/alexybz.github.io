@@ -160,7 +160,6 @@ h1 span {
 }
 .portrait {
   margin: 0;
-  transform: rotate(2deg);
 }
 .portrait img {
   width: 100%;
@@ -170,14 +169,6 @@ h1 span {
   display: block;
   filter: saturate(0.8);
   border-radius: 8px;
-}
-.portrait figcaption {
-  display: flex;
-  justify-content: space-between;
-  font-size: 11px;
-  color: var(--muted);
-  padding: 12px 2px;
-  gap: 12px;
 }
 .section {
   padding: 70px 0;
@@ -459,9 +450,6 @@ h3 {
   letter-spacing: 0;
   margin: 24px 0 30px;
 }
-.email span {
-  color: var(--accent);
-}
 footer {
   display: flex;
   justify-content: space-between;
@@ -520,7 +508,6 @@ footer {
     letter-spacing: 1.3px;
   }
   .portrait {
-    transform: none;
     max-width: 360px;
   }
   .portrait img {
@@ -689,15 +676,6 @@ footer {
 .social-link {
   width: 52px;
   gap: 5px;
-}
-.social-outbound {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1;
-}
-.social-link:hover .social-outbound,
-.social-link:focus-visible .social-outbound {
-  color: var(--accent);
 }
 
 .education {
