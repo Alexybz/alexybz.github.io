@@ -234,11 +234,6 @@ h3 {
   padding: 32px;
   border-radius: 8px;
 }
-.project-number {
-  font: 10px/1.6 monospace;
-  color: var(--muted);
-  letter-spacing: 1px;
-}
 .project h3 {
   margin: 24px 0 16px;
 }
