@@ -79,11 +79,6 @@ nav {
   align-items: center;
   font-size: 13px;
 }
-.nav-resume {
-  border: 1px solid var(--line);
-  padding: 8px 16px;
-  border-radius: 6px;
-}
 .hero {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
@@ -459,9 +454,6 @@ footer {
     justify-content: space-between;
     gap: 10px;
     font-size: 12px;
-  }
-  .nav-resume {
-    padding: 6px 10px;
   }
   .hero {
     grid-template-columns: 1fr;
